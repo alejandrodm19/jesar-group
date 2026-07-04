@@ -668,7 +668,7 @@ footer {
 .footer-top {
   display: flex;
   flex-direction: column;
-  gap: 32px;
+  gap: 40px;
   margin-bottom: 48px;
 }
 
@@ -676,7 +676,7 @@ footer {
   .footer-top {
     flex-direction: row;
     justify-content: space-between;
-    align-items: center;
+    align-items: flex-start;
   }
 }
 
@@ -684,6 +684,8 @@ footer {
   display: flex;
   flex-direction: column;
   gap: 24px;
+  flex: 1 1 300px;
+  max-width: 400px;
 }
 
 .footer-brand img {
@@ -695,19 +697,59 @@ footer {
 .footer-brand-desc {
   font-size: 16px;
   color: var(--color-on-surface-variant);
-  max-width: 320px;
+  line-height: 1.6;
+}
+
+.footer-heading {
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--color-primary);
+  margin-bottom: 20px;
+}
+
+.footer-contact {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  flex: 1 1 250px;
+  max-width: 300px;
+}
+
+.footer-contact-item {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  font-size: 16px;
+  color: var(--color-on-surface-variant);
+  line-height: 1.4;
+}
+
+.footer-contact-item .material-symbols-outlined {
+  color: var(--color-secondary);
+  margin-top: 2px;
+}
+
+.footer-contact-item a:hover {
+  color: var(--color-primary);
+  text-decoration: underline;
 }
 
 .footer-nav {
   display: flex;
-  flex-wrap: wrap;
-  gap: 24px 48px;
+  flex-direction: column;
+  gap: 12px;
+  flex: 1 1 150px;
+  max-width: 200px;
 }
 
 .footer-nav-link {
   font-size: 16px;
   font-weight: 600;
   color: var(--color-primary);
+  padding: 2px 0;
 }
 
 .footer-nav-link:hover {

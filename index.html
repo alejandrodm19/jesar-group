@@ -26,12 +26,12 @@
     </div>
 
     <nav class="nav-links">
-      <a class="nav-link active" href="#">Home</a>
-      <a class="nav-link" href="#">About Us</a>
+      <a class="nav-link active" href="#home">Home</a>
+      <a class="nav-link" href="#about">About Us</a>
       <a class="nav-link" href="#services">Services</a>
-      <a class="nav-link" href="#">Industries</a>
-      <a class="nav-link" href="#">Why Choose Us</a>
-      <a class="nav-link" href="#">Contact</a>
+      <a class="nav-link" href="#industries">Industries</a>
+      <a class="nav-link" href="#about">Why Choose Us</a>
+      <a class="nav-link" href="#contact">Contact</a>
     </nav>
 
     <div class="header-actions">
@@ -43,18 +43,18 @@
   </header>
 
   <div id="mobile-menu" class="mobile-menu">
-    <a class="nav-link" href="#">Home</a>
-    <a class="nav-link" href="#">About Us</a>
+    <a class="nav-link" href="#home">Home</a>
+    <a class="nav-link" href="#about">About Us</a>
     <a class="nav-link" href="#services">Services</a>
-    <a class="nav-link" href="#">Industries</a>
-    <a class="nav-link" href="#">Why Choose Us</a>
-    <a class="nav-link" href="#">Contact</a>
+    <a class="nav-link" href="#industries">Industries</a>
+    <a class="nav-link" href="#about">Why Choose Us</a>
+    <a class="nav-link" href="#contact">Contact</a>
     <button class="btn btn-primary">Schedule a Consultation</button>
   </div>
 
   <main>
     <!-- Hero Section -->
-    <section class="hero">
+    <section class="hero" id="home">
       <div class="hero-background">
         <div class="hero-bg-img" style="background-image: url('images/hero-bg.jpg')"></div>
         <div class="hero-overlay"></div>
@@ -169,7 +169,7 @@
     </section>
 
     <!-- "Who We Help" Section -->
-    <section class="who-we-help">
+    <section class="who-we-help" id="industries">
       <div class="container">
         <div class="who-we-help-intro text-center">
           <h2>Empowering Diverse Enterprises</h2>
@@ -223,7 +223,7 @@
     </section>
 
     <!-- "Why Choose Us" Section -->
-    <section class="why-choose-us">
+    <section class="why-choose-us" id="about">
       <div class="container">
         <div class="why-choose-us-visual">
           <div class="visual-image" style="background-image: url('images/why-choose-us.jpg')"></div>
@@ -272,15 +272,33 @@
           <p class="footer-brand-desc">Elevating enterprises through strategic operational excellence and elite business
             support.</p>
         </div>
+
+        <div class="footer-contact" id="contact">
+          <h4 class="footer-heading">Contact Us</h4>
+          <div class="footer-contact-item">
+            <span class="material-symbols-outlined">call</span>
+            <a href="tel:+12017042123">+1 (201) 704-2123</a>
+          </div>
+          <div class="footer-contact-item">
+            <span class="material-symbols-outlined">mail</span>
+            <a href="mailto:admin@jesargroup.com">admin@jesargroup.com</a>
+          </div>
+          <!-- <div class="footer-contact-item">
+            <span class="material-symbols-outlined">location_on</span>
+            <span>100 Pine St, Suite 1250<br />San Francisco, CA 94111</span>
+          </div> -->
+        </div>
+
         <nav class="footer-nav">
-          <a class="footer-nav-link" href="#">Privacy Policy</a>
-          <a class="footer-nav-link" href="#">Terms of Service</a>
-          <a class="footer-nav-link" href="#">LinkedIn</a>
-          <a class="footer-nav-link" href="#">Contact Us</a>
+          <h4 class="footer-heading">Navigation</h4>
+          <a class="footer-nav-link" href="#home">Home</a>
+          <a class="footer-nav-link" href="#about">About Us</a>
+          <a class="footer-nav-link" href="#services">Services</a>
+          <a class="footer-nav-link" href="#industries">Industries</a>
         </nav>
       </div>
       <div class="footer-bottom">
-        <p class="footer-copyright">© 2024 Jesar Group LLC. All rights reserved.</p>
+        <p class="footer-copyright">© 2026 Jesar Group LLC. All rights reserved.</p>
         <div class="footer-badge">
           <div class="footer-badge-line"></div>
           <span class="footer-badge-text">Excellence by Design</span>

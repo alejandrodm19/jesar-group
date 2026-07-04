@@ -96,4 +96,38 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     });
   });
+
+  // 5. Active Link Highlight on Scroll
+  const sections = document.querySelectorAll('section, footer');
+  const navLinks = document.querySelectorAll('.nav-links .nav-link');
+
+  window.addEventListener('scroll', () => {
+    let currentSectionId = '';
+    const headerHeight = header.offsetHeight || 73;
+    const scrollPosition = window.scrollY + headerHeight + 100; // threshold for trigger
+
+    sections.forEach(section => {
+      const sectionTop = section.offsetTop;
+      const sectionHeight = section.offsetHeight;
+      const sectionId = section.getAttribute('id');
+      
+      if (sectionId && scrollPosition >= sectionTop && scrollPosition < sectionTop + sectionHeight) {
+        currentSectionId = sectionId;
+      }
+    });
+
+    // Special check for bottom of page (Footer contact)
+    if ((window.innerHeight + window.scrollY) >= document.documentElement.scrollHeight - 100) {
+      currentSectionId = 'contact';
+    }
+
+    if (currentSectionId) {
+      navLinks.forEach(link => {
+        link.classList.remove('active');
+        if (link.getAttribute('href') === `#${currentSectionId}`) {
+          link.classList.add('active');
+        }
+      });
+    }
+  });
 });
